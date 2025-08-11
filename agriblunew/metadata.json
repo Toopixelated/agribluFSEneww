@@ -1,0 +1,8 @@
+{
+  "name": "AgriBlu",
+  "description": "A responsive landing page for AgriBlu, an innovative company specializing in intelligent aeroponics for controlled environment agriculture (CEA). The application showcases the technology, its benefits, and provides contact information.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "prompt": ""
+}
